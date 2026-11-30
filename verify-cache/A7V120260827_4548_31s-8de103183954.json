@@ -1,0 +1,1 @@
+{"category": "rider_rotates", "reason": "The tracked rider launches into the air; in frames 3\u20136 the board is above the body and the rider is sideways or inverted, which indicates a flip or rotation. Frames 7\u20138 show a splash landing before the rider rides away.", "model": "claude-opus-5-5"}

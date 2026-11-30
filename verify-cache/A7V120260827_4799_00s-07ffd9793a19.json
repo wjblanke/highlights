@@ -1,0 +1,1 @@
+{"category": "rider_rotates", "reason": "The rider is airborne in frames 0-5 with the body and board changing orientation (board above, body inverted in frames 3-4), then splashes into the water, which indicates a flip or rotation in the air.", "model": "claude-opus-5-5"}

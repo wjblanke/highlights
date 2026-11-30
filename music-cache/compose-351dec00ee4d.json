@@ -1,0 +1,87 @@
+{
+  "title": "Sunburst Kickflip",
+  "bpm": 96,
+  "key_root": 7,
+  "progression": [
+    {
+      "semitones_above_key": 0,
+      "quality": "maj"
+    },
+    {
+      "semitones_above_key": 9,
+      "quality": "min7"
+    },
+    {
+      "semitones_above_key": 2,
+      "quality": "min7"
+    },
+    {
+      "semitones_above_key": 7,
+      "quality": "dom7"
+    }
+  ],
+  "chord_rhythm": "..x..x.x..x.x---",
+  "bass": "r..o..r.o.r..fo.",
+  "kick": "x.....x...x..x..",
+  "clap": "....x..g....x.g.",
+  "closed_hat": "xxxxxxxxxxxxxxxx",
+  "open_hat": ".......x.......x",
+  "shaker": "x.x.x.x.x.x.x.x.",
+  "arp": "2.2.2.1-....0---",
+  "arrangement": [
+    {
+      "name": "Intro",
+      "bars": 4,
+      "layers": [
+        "chords",
+        "clap"
+      ]
+    },
+    {
+      "name": "Verse",
+      "bars": 8,
+      "layers": [
+        "kick",
+        "clap",
+        "hats",
+        "bass",
+        "chords"
+      ]
+    },
+    {
+      "name": "Hook",
+      "bars": 8,
+      "layers": [
+        "kick",
+        "clap",
+        "hats",
+        "bass",
+        "chords",
+        "arp"
+      ]
+    },
+    {
+      "name": "Breakdown",
+      "bars": 4,
+      "layers": [
+        "clap",
+        "chords",
+        "arp"
+      ]
+    },
+    {
+      "name": "Final Hook",
+      "bars": 8,
+      "layers": [
+        "kick",
+        "clap",
+        "hats",
+        "bass",
+        "chords",
+        "arp"
+      ]
+    }
+  ],
+  "sound": "atl",
+  "swing": 0.08
+}

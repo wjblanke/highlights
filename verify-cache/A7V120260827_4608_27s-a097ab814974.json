@@ -1,0 +1,1 @@
+{"category": "rider_rotates", "reason": "The kiteboarder is in a big air jump. His body orientation changes between frames, from facing the camera to showing his back and then sideways during the descent, which suggests a spin or rotation in the air before landing in a splash.", "model": "claude-opus-5-5"}

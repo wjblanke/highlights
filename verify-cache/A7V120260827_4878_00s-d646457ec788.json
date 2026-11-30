@@ -1,0 +1,1 @@
+{"category": "rider_rotates", "reason": "The rider is airborne in frames 0-5 with the wing overhead. The board and body orientation change from side-on, to board-toward-camera, to facing the other way, which suggests an aerial spin before the landing at frame 6.", "model": "claude-opus-5-5"}

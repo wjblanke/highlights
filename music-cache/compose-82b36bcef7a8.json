@@ -1,0 +1,94 @@
+{
+  "title": "Riptide Scorpion",
+  "bpm": 172,
+  "key_root": 4,
+  "progression": [
+    {
+      "semitones_above_key": 0,
+      "quality": "maj"
+    },
+    {
+      "semitones_above_key": 1,
+      "quality": "maj"
+    },
+    {
+      "semitones_above_key": 5,
+      "quality": "min"
+    },
+    {
+      "semitones_above_key": 1,
+      "quality": "maj"
+    }
+  ],
+  "chord_rhythm": "x.x.x.x.x.x.x---",
+  "bass": "r.r.o.r.r.f.o.r.",
+  "kick": "x...x...x...x...",
+  "clap": "....x..g....x.g.",
+  "closed_hat": "x.x.x.x.x.x.x.x.",
+  "open_hat": "..............x.",
+  "shaker": "x.xxx.xxx.xxx.xx",
+  "arp": "0---1---21234g--",
+  "arrangement": [
+    {
+      "name": "Intro - Tremolo Menace",
+      "bars": 4,
+      "layers": [
+        "arp"
+      ]
+    },
+    {
+      "name": "Drop In",
+      "bars": 8,
+      "layers": [
+        "kick",
+        "clap",
+        "hats",
+        "bass",
+        "chords",
+        "arp"
+      ]
+    },
+    {
+      "name": "Drum Break",
+      "bars": 4,
+      "layers": [
+        "kick",
+        "clap",
+        "hats"
+      ]
+    },
+    {
+      "name": "Rhythm Drive",
+      "bars": 8,
+      "layers": [
+        "kick",
+        "clap",
+        "hats",
+        "bass",
+        "chords"
+      ]
+    },
+    {
+      "name": "Lead and Bass Break",
+      "bars": 4,
+      "layers": [
+        "bass",
+        "arp"
+      ]
+    },
+    {
+      "name": "Full Throttle",
+      "bars": 8,
+      "layers": [
+        "kick",
+        "clap",
+        "hats",
+        "bass",
+        "chords",
+        "arp"
+      ]
+    }
+  ],
+  "sound": "surf",
+  "swing": 0.0
+}

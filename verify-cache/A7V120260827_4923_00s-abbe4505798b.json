@@ -1,0 +1,1 @@
+{"category": "rider_rotates", "reason": "The rider leaves the water with the board swinging steeply under her (frames 1\u20133 and again 7\u20139). Her body orientation changes through each airborne phase and landing, which reads as a jump with rotation rather than just a wing flip, though the small size of the rider makes this less than certain.", "model": "claude-opus-5-5"}

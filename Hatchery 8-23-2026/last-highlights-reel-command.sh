@@ -1,0 +1,3 @@
+#!/bin/sh
+# Last highlights-reel run, 2026-11-28 00:34
+cd /home/bill/video-highlights && /home/bill/video-highlights/.venv/bin/highlights-reel -i /home/bill/highlights -o '/home/bill/highlights/Hatchery 8-23-2026' --folder 'Hatchery 8-23-2026' --aspect 16:9 --title 'The Hatchery 8-23-2026' --outro --credit 'Filmed by John Akagi edited by @billanu' --batch --verify --clip-names --music --music-style 'Israel Kamakawiwoʻole (IZ) style gentle Hawaiian: strummed ukulele, slack-key guitar, sliding steel guitar lead, soft round bass, light ipu and shaker, original' --music-variety --sharpen 0.5 --fps 60

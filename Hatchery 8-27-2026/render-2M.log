@@ -1,0 +1,289 @@
+Excluding A7V120260827_4495_03s
+Excluding A7V120260827_4532_00s
+Excluding A7V120260827_4543_17s
+Excluding A7V120260827_4565_00s
+Excluding A7V120260827_4573_01s
+Excluding A7V120260827_4573_05s
+Excluding A7V120260827_4590_01s
+Excluding A7V120260827_4590_09s
+Excluding A7V120260827_4603_12s
+Excluding A7V120260827_4604_09s
+Excluding A7V120260827_4604_17s
+Excluding A7V120260827_4604_29s
+Excluding A7V120260827_4608_00s
+Excluding A7V120260827_4608_05s
+Excluding A7V120260827_4615_03s
+Excluding A7V120260827_4618_00s
+Excluding A7V120260827_4822_03s
+Excluding A7V120260827_4873_00s
+Excluding A7V120260827_4976_01s
+Verifying 249 clip(s) ...
+  dropping A7V120260827_4503_00s: wing_only (The rider stays upright on the foil board throughout, lifting and turning the wing overhead with some splash during a turn; the body never flips or spins.)
+  dropping A7V120260827_4505_00s: wing_only (The rider makes a small jump with the board airborne and tilted in frames 2-5, but stays upright under the wing throughout and lands without any flip or spin. Since the body never rotates, this is closest to wing_only.)
+  dropping A7V120260827_4512_17s: wing_only (The rider is airborne briefly in early frames (board in air, rider upright) and lands, but the body stays upright throughout without flipping or spinning; only the wing is maneuvered overhead. It looks like a small hop/landing, not a rotation.)
+  dropping A7V120260827_4512_35s: wing_only (The rider stays upright on the foil board throughout, holding the white wing overhead at varying angles; there is no jump, flip or tumble of the body. Another blue-wing rider passes in the foreground but doesn't rotate either.)
+  dropping A7V120260827_4515_23s: wing_only (The rider stays upright throughout, appearing to hop or ride on the foil, with no visible flip or spin of the body. Only the wing's orientation changes noticeably between frames.)
+  dropping A7V120260827_4516_00s: wing_only (The blue-wing rider stays upright on the board throughout, and only the wing is flipped overhead in frames 8–10. The white-wing rider's jump in the background appears to stay upright, with no clear body rotation.)
+  dropping A7V120260827_4519_00s: wing_only (The rider stays upright on the foil board throughout, just riding and pumping with the wing held up; there is no flip, spin or crash of the body. Nothing else in the clip rotates either, so wing_only is the closest fit.)
+  dropping A7V120260827_4521_37s: wing_only (The rider appears to be riding on the foil, possibly slightly airborne, but the body stays upright throughout the frames with no flip or spin; only the wing position shifts as it is handled. The orange wing in the background is another rider who also shows no rotation.)
+  dropping A7V120260827_4522_29s: wing_only (Across all close-ups the rider stays upright on the board with the sail beside them, and the body never flips, spins or tumbles. Only the sail's angle shifts slightly as the rider moves across the water.)
+  dropping A7V120260827_4523_26s: background_only (The main rider with the blue wing stays upright on the board throughout. The airborne flip comes from a second rider with a white wing in the background, who is seen inverted mid-air in frames 3–4 and 9–10.)
+  dropping A7V120260827_4524_27s: wing_only (The main rider with the orange wing stays upright, riding on the foil in a similar stance through every close-up, and the wing only shifts slightly. There is no jump, flip or tumble, and the background rider with the white wing also just rides.)
+  dropping A7V120260827_4543_27s: background_only (The orange-wing main rider stays upright throughout, doing at most a small hop with no flip or spin. The visible rotation and splash come from the white-wing rider in the background, who appears to jump and crash.)
+  dropping A7V120260827_4543_33s: wing_only (The rider jumps and hangs beneath the wing as it swings to a flat overhead position, but his body stays head-up in every frame and shows no visible flip or spin. Only the wing changes orientation, so this is the closest fit, though the rider leaves the water rather than staying on the surface.)
+  dropping A7V120260827_4547_04s: wing_only (The rider pops a small jump and lands with a splash, but the body stays upright throughout, with no flip, spin or tumble. Only the board tilts in the air and the wing keeps a similar orientation.)
+  dropping A7V120260827_4567_00s: wing_only (The rider stays upright on the foiling board throughout, carving and turning while the wing is flipped and repositioned overhead; there is no jump, flip or tumble of the rider's body.)
+  dropping A7V120260827_4568_01s: wing_only (The rider stays upright on the foil board throughout, only the wing is rotated/flipped in front of them during what looks like a turn; no airborne flip or tumble of the body.)
+  dropping A7V120260827_4569_01s: wing_only (The rider stays upright on the board throughout, with splash at the start but no body flip or tumble; only the wing is swung around and repositioned, as in a wing flip during a turn.)
+  dropping A7V120260827_4569_05s: wing_only (The main rider stays on the board, flipping the wing overhead during a turn/jibe; the body never flips or spins in the air. Another rider passes by in the foreground but doesn't rotate either.)
+  dropping A7V120260827_4573_11s: wing_only (The rider appears to stay on the foiling board throughout, riding across the water; only the wing changes orientation, ending up held flat overhead as in a transition, with no clear flip or spin of the rider's body.)
+  dropping A7V120260827_4584_03s: wing_only (The rider stays upright on the foil board throughout, holding the wing in a consistent pose with no flip or spin; some close-ups lose the rider (tracking misses), but the full frames show no rotation of the rider's body.)
+  dropping A7V120260827_4585_09s: wing_only (The rider jumps briefly but stays upright and facing the same way throughout. Only the wing swings from in front of the body to overhead and back, with no flip or spin of the rider's body.)
+  dropping A7V120260827_4594_17s: background_only (The main rider is a kitesurfer who stays upright riding across the water throughout; the only rotation-like action comes from a nearby wing foiler flipping and maneuvering a wing beside them, and the main rider's body never rotates.)
+  dropping A7V120260827_4620_02s: wing_only (The rider makes a small hop (frames 3-4) and lands with a splash, but keeps the same facing and wing orientation throughout, with no visible flip or spin of the body. The rider stays on the board, so this fits best as no body rotation.)
+  dropping A7V120260827_4639_00s: wing_only (The rider stays upright on the foil board throughout, riding and adjusting/turning; only the wing changes orientation overhead, with no flip, spin, or crash of the body.)
+  dropping A7V120260827_4641_03s: background_only (The tracked rider with the blue wing stays upright on the board throughout. The white-wing rider nearby is the one who launches and goes inverted in the air, then crashes.)
+  dropping A7V120260827_4660_11s: background_only (The blue-wing rider in the foreground stays upright and riding on the foil throughout the clip. The aerial rotation comes from the white-wing rider in the background, who jumps and appears to flip and then lands or crashes.)
+  dropping A7V120260827_4670_07s: wing_only (The rider stays upright on the board throughout, carving and turning while the wing is swung and flipped overhead; there is no flip or spin of the rider's body.)
+  dropping A7V120260827_4671_01s: wing_only (The main rider stays upright on the foil board throughout, riding along with another rider nearby; only the wing position changes, with no flip or spin of the body.)
+  dropping A7V120260827_4674_11s: wing_only (The main rider with the blue wing stays upright on the foil board throughout, riding and slightly hopping with no body rotation. The other rider with the white wing passes behind but doesn't flip either, so nothing in the clip clearly fits a rotation category.)
+  dropping A7V120260827_4677_03s: wing_only (The main rider stays upright on the foil board throughout, riding alongside a second rider; only the wings are moved and repositioned, and there is no body flip or spin.)
+  dropping A7V120260827_4683_00s: wing_only (The rider stays standing on the board throughout, riding and turning while the wing shifts sides; there is no jump, flip or crash with body rotation.)
+  dropping A7V120260827_4793_01s: wing_only (The main rider stays upright on the board throughout while the wing is swung and flipped around during a turn; no body flip or spin occurs.)
+  dropping A7V120260827_4793_23s: wing_only (The tracked rider stays upright on the board while the teal wing is dropped and turned near the water, apparently during a transition. Their body never flips, spins or tumbles, and the other nearby riders just keep riding.)
+  dropping A7V120260827_4795_00s: background_only (The main rider (no wing) stays upright on the foil board throughout, only turning and pumping; the rotation is another rider in the background handling or flipping a purple wing near the water.)
+  dropping A7V120260827_4811_03s: background_only (The main orange-wing rider stays upright on the board throughout, while a background rider with another orange wing jumps and crashes with a splash (frames 7-10). The main rider never rotates.)
+  dropping A7V120260827_4825_03s: wing_only (The main rider with the orange wing stays upright on the foil board throughout, only maneuvering and swinging the wing around during a turn. There is no flip, spin or crash of the rider's body.)
+  dropping A7V120260827_4830_00s: background_only (The main rider, a kid foiling without a wing, stays upright on the board throughout, only crouching and pumping, with no flip or spin. Any wing turning or other action comes from the wingfoilers in the background.)
+  dropping A7V120260827_4830_07s: background_only (The main rider, apparently without a wing, wobbles, kneels and falls into the water without any clear flip or tumble. The only possible rotation is another wing rider crashing near the end of the clip.)
+  dropping A7V120260827_4840_00s: wing_only (The rider stays standing on the foil board throughout, changing direction while the wing is flipped/rotated overhead during the transition; no body flip or spin is visible.)
+  dropping A7V120260827_4860_08s: background_only (The main rider with the teal wing stays upright riding steadily throughout; the only other activity is a second rider with an orange wing passing by, and neither shows a clear body rotation by the main rider.)
+  dropping A7V120260827_4869_07s: background_only (The main rider with the white wing stays upright on the foil board throughout the clip, while a different rider with an orange wing jumps, flips through the air behind them and splashes down.)
+  dropping A7V120260827_4876_18s: wing_only (Two riders appear; the main rider stays standing on the board throughout while the wing is lifted and flipped overhead during a transition, with no body rotation or crash. The other rider also just foils normally.)
+  dropping A7V120260827_4877_03s: wing_only (The teal-wing rider stays on the board throughout, foiling and turning while the wing shifts position; there is no jump, flip, spin or crash of the rider's body.)
+  dropping A7V120260827_4882_00s: wing_only (The main rider stays upright on the board throughout while the white wing is flipped and rotated overhead during a turn/jibe; the rider's body never flips or spins.)
+  dropping A7V120260827_4888_00s: wing_only (The main rider stays upright on the foil board throughout, just riding and handling the wing with no jump or body rotation. Another rider with an orange wing appears in the background, but no one clearly flips.)
+  dropping A7V120260827_4896_01s: wing_only (The main rider stays standing on the red foil board throughout, pumping and carving a turn so the board changes direction. Their body never flips, spins or tumbles in the air.)
+  dropping A7V120260827_4900_02s: wing_only (The rider stays upright on the board through the frames while the wing swings from vertical to overhead and horizontal, with the foil breaching briefly. There is no visible flip or spin of the rider's body before they drop out of view at the end.)
+  dropping A7V120260827_4902_05s: wing_only (The main rider stays upright on the board throughout, foiling and switching the wing's orientation during a transition; no body flip or spin occurs.)
+  dropping A7V120260827_4905_01s: wing_only (The main rider with the teal wing stays upright on the board throughout, riding and turning while handling the wing, with no flip, spin or tumble of the body. The orange-wing rider passing in front does not rotate either.)
+  dropping A7V120260827_4910_00s: wing_only (The main rider with the white wing stays on the foil board throughout, just riding and leaning with the wing held overhead. There is no flip or tumble of the body; the orange-wing rider in the background also just rides.)
+  dropping A7V120260827_4916_13s: wing_only (The rider stays standing on the foiling board throughout while flipping the wing overhead during a turn; her body only turns with the jibe rather than flipping or spinning in the air.)
+  dropping A7V120260827_4916_33s: wing_only (The rider does a small hop and lands with a splash, but keeps the same body orientation and stays upright with the wing held to the left throughout. There is no visible flip, spin or tumble of the rider's body.)
+  dropping A7V120260827_4924_13s: background_only (The main rider, foiling without a wing, stays upright and only crouches and pumps, with no body rotation. The only turning or flipping is by other riders' wings in the background.)
+  dropping A7V120260827_4940_35s: wing_only (The wing foiler stays upright on the board throughout. Only the wing changes orientation as they turn, and nobody's body visibly flips or tumbles. The windsurfer in the foreground just sails past.)
+  dropping A7V120260827_4944_13s: wing_only (The rider jumps high with the wing held overhead, but the body stays upright throughout the air time and through the splash-down, then rides away. Only the board and wing angles change, with no flip or spin of the rider's body.)
+  dropping A7V120260827_4946_05s: wing_only (The main rider with the teal wing stays standing on the board throughout, carrying and repositioning the wing as he rides past the other riders; there is no jump, flip or tumble of his body.)
+  dropping A7V120260827_4949_12s: wing_only (The rider stays upright on the board throughout while the wing is swung and flipped overhead during a turn/transition; the rider's body never flips or spins.)
+  dropping A7V120260827_4950_35s: background_only (The main rider in the orange vest stays upright on the foil throughout, only moving the teal wing, while a background rider jumps high and flips/rotates in the air behind them.)
+  dropping A7V120260827_4951_35s: wing_only (The rider stays upright on the foil board throughout all close-ups, just riding and holding the wing; no flip, spin, or tumble of the body occurs.)
+  dropping A7V120260827_4954_00s: background_only (The tracked main rider with the white wing stays upright on the board throughout, while a different rider with a green wing jumps high and crashes with a big splash in the background.)
+  dropping A7V120260827_4959_11s: wing_only (The rider appears to stay upright on the foil throughout, riding or pumping with the wing held up; no flip or spin of the body is visible. Any apparent change is just wing handling, though the rider is small in frame.)
+  dropping A7V120260827_4963_01s: wing_only (The rider stays standing on the foil board throughout, lifting and flipping the wing overhead during a transition; the body never leaves the board or rotates in the air.)
+  dropping A7V120260827_4963_29s: wing_only (The main rider stays on the foil board throughout, riding and jumping slightly but without the body flipping or spinning; only the wing changes orientation as they maneuver. Other riders appear later but nothing rotates.)
+  dropping A7V120260827_4966_00s: wing_only (The rider stays upright on the board through a turn while the wing is flipped and swapped overhead; there is no clear flip, spin or tumble of the rider's body.)
+Framing 185 clip(s) for 1280x720 ...
+  finding the rider in 185 clip(s) with claude-haiku-5-5 ...
+  submitted batch msgbatch_018mVS6BtuH4jq5JYsMNxcJW (185 requests, half price); usually done within an hour. Safe to stop or sleep the computer: run the same command again to pick it up.
+  batch in_progress: 0 of 185 done (0 min)
+  rider finding: 185 call(s) (batch, half price), 664,935 in / 194,594 out tokens, ~$0.08
+  A7V120260827_4483_43s: fixed crop, local detector
+  A7V120260827_4504_11s: smooth pan, 417px total, rider found by claude-haiku-5-5
+  A7V120260827_4505_25s: fixed crop, rider found by claude-haiku-5-5
+  A7V120260827_4506_07s: fixed crop, rider found by claude-haiku-5-5
+  A7V120260827_4507_15s: smooth pan, 519px total, rider found by claude-haiku-5-5
+  A7V120260827_4508_01s: fixed crop, rider found by claude-haiku-5-5
+  A7V120260827_4510_21s: fixed crop, rider found by claude-haiku-5-5
+  A7V120260827_4511_21s: fixed crop, rider found by claude-haiku-5-5
+  A7V120260827_4511_33s: smooth pan, 689px total, rider found by claude-haiku-5-5
+  A7V120260827_4512_46s: fixed crop, rider found by claude-haiku-5-5
+  A7V120260827_4513_09s: fixed crop, rider found by claude-haiku-5-5
+  A7V120260827_4514_11s: fixed crop, rider found by claude-haiku-5-5
+  A7V120260827_4517_20s: smooth pan, 527px total, rider found by claude-haiku-5-5
+  A7V120260827_4518_10s: fixed crop, rider found by claude-haiku-5-5
+  A7V120260827_4519_07s: fixed crop, rider found by claude-haiku-5-5
+  A7V120260827_4520_00s: fixed crop, rider found by claude-haiku-5-5
+  A7V120260827_4522_37s: fixed crop, rider found by claude-haiku-5-5
+  A7V120260827_4523_16s: smooth pan, 408px total, rider found by claude-haiku-5-5
+  A7V120260827_4523_37s: fixed crop, rider found by claude-haiku-5-5
+  A7V120260827_4524_12s: fixed crop, rider found by claude-haiku-5-5
+  A7V120260827_4524_31s: smooth pan, 516px total, rider found by claude-haiku-5-5
+  A7V120260827_4527_02s: smooth pan, 953px total, rider found by claude-haiku-5-5
+  A7V120260827_4528_08s: smooth pan, 815px total, rider found by claude-haiku-5-5
+  A7V120260827_4529_23s: fixed crop, rider found by claude-haiku-5-5
+  A7V120260827_4530_00s: smooth pan, 321px total, rider found by claude-haiku-5-5
+  A7V120260827_4532_06s: fixed crop, rider found by claude-haiku-5-5
+  A7V120260827_4536_06s: smooth pan, 518px total, rider found by claude-haiku-5-5
+  A7V120260827_4537_02s: smooth pan, 491px total, rider found by claude-haiku-5-5
+  A7V120260827_4538_01s: smooth pan, 714px total, rider found by claude-haiku-5-5
+  A7V120260827_4539_00s: fixed crop, rider found by claude-haiku-5-5
+  A7V120260827_4542_01s: smooth pan, 1199px total, rider found by claude-haiku-5-5
+  A7V120260827_4545_06s: smooth pan, 938px total, rider found by claude-haiku-5-5
+  A7V120260827_4546_06s: smooth pan, 717px total, rider found by claude-haiku-5-5
+  A7V120260827_4548_31s: fixed crop, rider found by claude-haiku-5-5
+  A7V120260827_4549_00s: smooth pan, 504px total, rider found by claude-haiku-5-5
+  A7V120260827_4552_01s: smooth pan, 552px total, rider found by claude-haiku-5-5
+  A7V120260827_4555_00s: fixed crop, rider found by claude-haiku-5-5
+  A7V120260827_4556_00s: smooth pan, 719px total, rider found by claude-haiku-5-5
+  A7V120260827_4558_03s: smooth pan, 827px total, rider found by claude-haiku-5-5
+  A7V120260827_4559_05s: smooth pan, 286px total, rider found by claude-haiku-5-5
+  A7V120260827_4560_03s: smooth pan, 595px total, rider found by claude-haiku-5-5
+  A7V120260827_4562_01s: fixed crop, rider found by claude-haiku-5-5
+  A7V120260827_4564_01s: fixed crop, rider found by claude-haiku-5-5
+  A7V120260827_4564_12s: smooth pan, 796px total, rider found by claude-haiku-5-5
+  A7V120260827_4565_07s: fixed crop, rider found by claude-haiku-5-5
+  A7V120260827_4568_05s: smooth pan, 611px total, rider found by claude-haiku-5-5
+  A7V120260827_4570_10s: fixed crop, rider found by claude-haiku-5-5
+  A7V120260827_4571_01s: smooth pan, 725px total, rider found by claude-haiku-5-5
+  A7V120260827_4574_04s: smooth pan, 594px total, rider found by claude-haiku-5-5
+  A7V120260827_4575_00s: smooth pan, 930px total, rider found by claude-haiku-5-5, 1 camera jolt(s) steadied
+  A7V120260827_4576_13s: fixed crop, rider found by claude-haiku-5-5
+  A7V120260827_4577_00s: smooth pan, 744px total, rider found by claude-haiku-5-5
+  A7V120260827_4578_00s: smooth pan, 909px total, rider found by claude-haiku-5-5
+  A7V120260827_4579_13s: smooth pan, 215px total, rider found by claude-haiku-5-5
+  A7V120260827_4581_09s: fixed crop, rider found by claude-haiku-5-5
+  A7V120260827_4582_29s: fixed crop, rider found by claude-haiku-5-5
+  A7V120260827_4583_01s: smooth pan, 534px total, rider found by claude-haiku-5-5
+  A7V120260827_4584_11s: fixed crop, rider found by claude-haiku-5-5
+  A7V120260827_4587_00s: smooth pan, 871px total, rider found by claude-haiku-5-5
+  A7V120260827_4588_01s: smooth pan, 507px total, rider found by claude-haiku-5-5
+  A7V120260827_4589_01s: smooth pan, 926px total, rider found by claude-haiku-5-5
+  A7V120260827_4591_00s: fixed crop, rider found by claude-haiku-5-5
+  A7V120260827_4592_00s: smooth pan, 301px total, rider found by claude-haiku-5-5
+  A7V120260827_4593_09s: smooth pan, 800px total, rider found by claude-haiku-5-5
+  A7V120260827_4594_04s: fixed crop, rider found by claude-haiku-5-5
+  A7V120260827_4596_05s: smooth pan, 402px total, rider found by claude-haiku-5-5
+  A7V120260827_4597_00s: fixed crop, rider found by claude-haiku-5-5
+  A7V120260827_4598_01s: smooth pan, 729px total, rider found by claude-haiku-5-5, 1 camera jolt(s) steadied
+  A7V120260827_4599_01s: smooth pan, 899px total, rider found by claude-haiku-5-5
+  A7V120260827_4600_00s: smooth pan, 246px total, rider found by claude-haiku-5-5
+  A7V120260827_4601_04s: smooth pan, 1076px total, rider found by claude-haiku-5-5, 1 camera jolt(s) steadied
+  A7V120260827_4606_00s: fixed crop, rider found by claude-haiku-5-5
+  A7V120260827_4608_21s: fixed crop, rider found by claude-haiku-5-5
+  A7V120260827_4608_27s: fixed crop, rider found by claude-haiku-5-5
+  A7V120260827_4610_11s: smooth pan, 402px total, rider found by claude-haiku-5-5
+  A7V120260827_4611_03s: smooth pan, 863px total, rider found by claude-haiku-5-5
+  A7V120260827_4613_07s: smooth pan, 364px total, rider found by claude-haiku-5-5
+  A7V120260827_4616_13s: smooth pan, 527px total, rider found by claude-haiku-5-5
+  A7V120260827_4621_11s: smooth pan, 528px total, rider found by claude-haiku-5-5
+  A7V120260827_4623_00s: smooth pan, 493px total, rider found by claude-haiku-5-5
+  A7V120260827_4626_03s: smooth pan, 478px total, rider found by claude-haiku-5-5
+  A7V120260827_4627_01s: smooth pan, 703px total, rider found by claude-haiku-5-5
+  A7V120260827_4629_02s: smooth pan, 392px total, rider found by claude-haiku-5-5
+  A7V120260827_4630_01s: smooth pan, 1226px total, rider found by claude-haiku-5-5
+  A7V120260827_4631_03s: fixed crop, rider found by claude-haiku-5-5
+  A7V120260827_4632_05s: smooth pan, 508px total, rider found by claude-haiku-5-5
+  A7V120260827_4633_00s: fixed crop, rider found by claude-haiku-5-5
+  A7V120260827_4636_05s: fixed crop, rider found by claude-haiku-5-5
+  A7V120260827_4638_01s: fixed crop, rider found by claude-haiku-5-5
+  A7V120260827_4643_03s: smooth pan, 357px total, rider found by claude-haiku-5-5
+  A7V120260827_4644_07s: fixed crop, rider found by claude-haiku-5-5
+  A7V120260827_4649_03s: fixed crop, rider found by claude-haiku-5-5
+  A7V120260827_4653_00s: smooth pan, 464px total, rider found by claude-haiku-5-5
+  A7V120260827_4654_05s: fixed crop, rider found by claude-haiku-5-5
+  A7V120260827_4656_00s: fixed crop, rider found by claude-haiku-5-5
+  A7V120260827_4657_01s: fixed crop, rider found by claude-haiku-5-5
+  A7V120260827_4659_03s: fixed crop, rider found by claude-haiku-5-5
+  A7V120260827_4662_04s: fixed crop, rider found by claude-haiku-5-5
+  A7V120260827_4665_16s: smooth pan, 440px total, rider found by claude-haiku-5-5
+  A7V120260827_4668_07s: smooth pan, 608px total, rider found by claude-haiku-5-5
+  A7V120260827_4669_03s: smooth pan, 397px total, rider found by claude-haiku-5-5
+  A7V120260827_4671_09s: fixed crop, rider found by claude-haiku-5-5
+  A7V120260827_4674_00s: fixed crop, rider found by claude-haiku-5-5
+  A7V120260827_4677_29s: fixed crop, rider found by claude-haiku-5-5
+  A7V120260827_4678_05s: fixed crop, rider found by claude-haiku-5-5
+  A7V120260827_4679_10s: smooth pan, 619px total, rider found by claude-haiku-5-5
+  A7V120260827_4680_09s: smooth pan, 545px total, rider found by claude-haiku-5-5
+  A7V120260827_4681_15s: fixed crop, rider found by claude-haiku-5-5
+  A7V120260827_4799_00s: fixed crop, rider found by claude-haiku-5-5
+  A7V120260827_4808_00s: fixed crop, rider found by claude-haiku-5-5
+  A7V120260827_4811_11s: fixed crop, rider found by claude-haiku-5-5
+  A7V120260827_4813_43s: fixed crop, rider found by claude-haiku-5-5
+  A7V120260827_4818_15s: fixed crop, rider found by claude-haiku-5-5
+  A7V120260827_4828_00s: fixed crop, rider found by claude-haiku-5-5
+  A7V120260827_4845_00s: fixed crop, rider found by claude-haiku-5-5
+  A7V120260827_4852_01s: smooth pan, 810px total, rider found by claude-haiku-5-5
+  A7V120260827_4854_00s: fixed crop, rider found by claude-haiku-5-5
+  A7V120260827_4855_01s: smooth pan, 631px total, rider found by claude-haiku-5-5
+  A7V120260827_4856_02s: fixed crop, rider found by claude-haiku-5-5
+  A7V120260827_4857_16s: fixed crop, rider found by claude-haiku-5-5
+  A7V120260827_4859_00s: fixed crop, rider found by claude-haiku-5-5
+  A7V120260827_4860_12s: fixed crop, rider found by claude-haiku-5-5
+  A7V120260827_4862_04s: smooth pan, 383px total, rider found by claude-haiku-5-5
+  A7V120260827_4863_02s: smooth pan, 460px total, rider found by claude-haiku-5-5
+  A7V120260827_4864_00s: smooth pan, 482px total, rider found by claude-haiku-5-5
+  A7V120260827_4867_13s: fixed crop, rider found by claude-haiku-5-5
+  A7V120260827_4870_00s: smooth pan, 476px total, rider found by claude-haiku-5-5
+  A7V120260827_4871_03s: smooth pan, 500px total, rider found by claude-haiku-5-5
+  A7V120260827_4873_05s: smooth pan, 1119px total, rider found by claude-haiku-5-5
+  A7V120260827_4876_24s: fixed crop, rider found by claude-haiku-5-5
+  A7V120260827_4876_38s: smooth pan, 668px total, rider found by claude-haiku-5-5
+  A7V120260827_4877_25s: fixed crop, rider found by claude-haiku-5-5
+  A7V120260827_4878_00s: smooth pan, 166px total, rider found by claude-haiku-5-5
+  A7V120260827_4879_02s: fixed crop, rider found by claude-haiku-5-5
+  A7V120260827_4881_03s: smooth pan, 441px total, rider found by claude-haiku-5-5
+  A7V120260827_4883_04s: smooth pan, 437px total, rider found by claude-haiku-5-5
+  A7V120260827_4885_11s: fixed crop, rider found by claude-haiku-5-5
+  A7V120260827_4886_01s: smooth pan, 1048px total, rider found by claude-haiku-5-5
+  A7V120260827_4887_26s: fixed crop, rider found by claude-haiku-5-5
+  A7V120260827_4888_17s: smooth pan, 534px total, rider found by claude-haiku-5-5
+  A7V120260827_4891_11s: fixed crop, rider found by claude-haiku-5-5
+  A7V120260827_4893_01s: smooth pan, 468px total, rider found by claude-haiku-5-5
+  A7V120260827_4898_04s: smooth pan, 673px total, rider found by claude-haiku-5-5
+  A7V120260827_4899_15s: fixed crop, rider found by claude-haiku-5-5
+  A7V120260827_4904_01s: smooth pan, 618px total, rider found by claude-haiku-5-5
+  A7V120260827_4905_16s: fixed crop, rider found by claude-haiku-5-5
+  A7V120260827_4906_01s: smooth pan, 571px total, rider found by claude-haiku-5-5
+  A7V120260827_4909_03s: smooth pan, 413px total, rider found by claude-haiku-5-5
+  A7V120260827_4911_01s: smooth pan, 735px total, rider found by claude-haiku-5-5
+  A7V120260827_4914_03s: fixed crop, rider found by claude-haiku-5-5
+  A7V120260827_4917_05s: fixed crop, rider found by claude-haiku-5-5
+  A7V120260827_4920_15s: fixed crop, rider found by claude-haiku-5-5
+  A7V120260827_4923_00s: fixed crop, rider found by claude-haiku-5-5
+  A7V120260827_4928_00s: smooth pan, 658px total, rider found by claude-haiku-5-5
+  A7V120260827_4929_02s: fixed crop, rider found by claude-haiku-5-5
+  A7V120260827_4931_10s: smooth pan, 455px total, rider found by claude-haiku-5-5
+  A7V120260827_4933_00s: smooth pan, 318px total, rider found by claude-haiku-5-5, 1 camera jolt(s) steadied
+  A7V120260827_4935_00s: fixed crop, rider found by claude-haiku-5-5
+  A7V120260827_4939_16s: fixed crop, rider found by claude-haiku-5-5
+  A7V120260827_4944_00s: fixed crop, rider found by claude-haiku-5-5
+  A7V120260827_4946_11s: fixed crop, rider found by claude-haiku-5-5
+  A7V120260827_4947_07s: fixed crop, rider found by claude-haiku-5-5
+  A7V120260827_4948_31s: fixed crop, rider found by claude-haiku-5-5
+  A7V120260827_4948_34s: fixed crop, rider found by claude-haiku-5-5
+  A7V120260827_4948_41s: fixed crop, rider found by claude-haiku-5-5
+  A7V120260827_4952_00s: fixed crop, rider found by claude-haiku-5-5
+  A7V120260827_4953_03s: smooth pan, 581px total, rider found by claude-haiku-5-5
+  A7V120260827_4955_04s: smooth pan, 423px total, rider found by claude-haiku-5-5
+  A7V120260827_4957_11s: fixed crop, rider found by claude-haiku-5-5
+  A7V120260827_4958_09s: fixed crop, rider found by claude-haiku-5-5
+  A7V120260827_4959_15s: fixed crop, rider found by claude-haiku-5-5
+  A7V120260827_4960_00s: fixed crop, rider found by claude-haiku-5-5
+  A7V120260827_4961_03s: fixed crop, rider found by claude-haiku-5-5
+  A7V120260827_4962_31s: fixed crop, rider found by claude-haiku-5-5
+  A7V120260827_4963_39s: fixed crop, rider found by claude-haiku-5-5
+  A7V120260827_4966_11s: fixed crop, rider found by claude-haiku-5-5
+  A7V120260827_4967_00s: fixed crop, rider found by claude-haiku-5-5
+  A7V120260827_4968_22s: fixed crop, rider found by claude-haiku-5-5
+  A7V120260827_4969_00s: smooth pan, 894px total, rider found by claude-haiku-5-5
+  A7V120260827_4970_03s: fixed crop, rider found by claude-haiku-5-5
+  A7V120260827_4970_09s: fixed crop, rider found by claude-haiku-5-5
+  A7V120260827_4971_05s: fixed crop, rider found by claude-haiku-5-5
+  A7V120260827_4972_05s: fixed crop, rider found by claude-haiku-5-5
+  A7V120260827_4975_05s: fixed crop, rider found by claude-haiku-5-5
+  A7V120260827_4976_19s: fixed crop, rider found by claude-haiku-5-5
+Rendered mosaic of 185 clip(s) for a 4s card
+Rendered title screen "The Hatchery 8-27-2026"
+Rendered mosaic of 185 clip(s) for a 20.5s card
+Rendered outro "The Hatchery 8-27-2026"
+Joining 187 clip(s) with 0.4s fades ...
+  rendering clips 1-30 of 187 (group 1 of 7) ...
+  rendering clips 31-60 of 187 (group 2 of 7) ...
+  rendering clips 61-90 of 187 (group 3 of 7) ...
+  rendering clips 91-120 of 187 (group 4 of 7) ...
+  rendering clips 121-150 of 187 (group 5 of 7) ...
+  rendering clips 151-180 of 187 (group 6 of 7) ...
+  rendering clips 181-187 of 187 (group 7 of 7) ...
+  joining 7 groups ...
+Using cached track "Halfpipe Horizon" (116 BPM, 5 sections)
+Wrote /home/bill/highlights/Hatchery 8-27-2026/Hatchery8-27-2026_2M.mp4 (795.8s, with music)
