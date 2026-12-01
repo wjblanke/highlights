@@ -1,0 +1,1 @@
+{"category": "rider_rotates", "reason": "The rider is airborne in frames 0\u20134 with legs tucked and the board turning from flat to vertical, and the body turns from facing the camera to facing away before a splashy landing. This suggests an aerial spin rather than just a wing flip, though the rotation is not entirely clear from the frames.", "model": "claude-opus-5-5"}

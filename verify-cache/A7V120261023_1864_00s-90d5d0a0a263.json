@@ -1,0 +1,1 @@
+{"category": "rider_rotates", "reason": "The rider lifts off the water around frames 4-7 (spray at takeoff/landing) and the wing and body orientation swap sides through the sequence, indicating an aerial spin rather than just a wing flip while standing.", "model": "claude-opus-5-5"}

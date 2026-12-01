@@ -1,0 +1,1 @@
+{"category": "rider_rotates", "reason": "The rider is airborne in frames 0-2, tilted sideways and going over, then crashes into the water in a big splash (frames 3-5) before surfacing beside the wing. That is a tumbling crash or rotation of the rider's own body, not just the wing turning.", "model": "claude-opus-5-5"}

@@ -1,0 +1,1 @@
+{"category": "rider_rotates", "reason": "The rider leaves the water and, while airborne (frames 0-5), the board's heading swings from side-on to end-on, suggesting the rider spins in the air. They then land in a splash and ride away, though it is hard to confirm the rotation fully from these frames.", "model": "claude-opus-5-5"}

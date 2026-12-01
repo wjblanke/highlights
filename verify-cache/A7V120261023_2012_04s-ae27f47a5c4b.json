@@ -1,0 +1,1 @@
+{"category": "rider_rotates", "reason": "The rider launches off the water and is fully airborne in frames 5\u20139. While airborne, the body and board change orientation relative to the wing, suggesting an aerial rotation, before the rider lands in a spray in frames 10\u201311.", "model": "claude-opus-5-5"}

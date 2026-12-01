@@ -1,0 +1,74 @@
+{
+  "title": "Desert Velocity",
+  "bpm": 124,
+  "key_root": 9,
+  "progression": [
+    {
+      "semitones_above_key": 0,
+      "quality": "min9"
+    },
+    {
+      "semitones_above_key": 8,
+      "quality": "maj7"
+    },
+    {
+      "semitones_above_key": 3,
+      "quality": "maj"
+    },
+    {
+      "semitones_above_key": 10,
+      "quality": "sus2"
+    }
+  ],
+  "chord_rhythm": "..x-..x-..x-.x-.",
+  "bass": "..r-.or-..r-.fo.",
+  "kick": "x...x...x...x...",
+  "clap": "....x.......x...",
+  "closed_hat": ".x.x.x.x.x.x.x.x",
+  "open_hat": "..x...x...x...x.",
+  "shaker": "x.xxx.xxx.xxx.xx",
+  "arp": "02340.42.03.4.2.",
+  "arrangement": [
+    {
+      "name": "Intro",
+      "bars": 4,
+      "layers": [
+        "kick",
+        "hats",
+        "chords"
+      ]
+    },
+    {
+      "name": "Build",
+      "bars": 8,
+      "layers": [
+        "kick",
+        "clap",
+        "hats",
+        "bass",
+        "chords"
+      ]
+    },
+    {
+      "name": "Drop",
+      "bars": 16,
+      "layers": [
+        "kick",
+        "clap",
+        "hats",
+        "bass",
+        "chords",
+        "arp"
+      ]
+    },
+    {
+      "name": "Breakdown",
+      "bars": 8,
+      "layers": [
+        "clap",
+        "chords",
+        "arp"
+      ]
+    }
+  ]
+}
