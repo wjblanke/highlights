@@ -1,0 +1,1 @@
+{"category": "rider_rotates", "reason": "The footage is sideways, but relative to the water and treeline the windsurfer's orientation changes through frames 4-7, with the rider and sail turning over before a big splash. That points to a real rotation, likely a loop or tumbling crash, rather than an artifact of the sideways camera.", "model": "claude-opus-5-5"}

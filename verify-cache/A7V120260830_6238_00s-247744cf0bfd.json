@@ -1,0 +1,1 @@
+{"category": "rider_rotates", "reason": "The rider is airborne with the wing in the opening frames and appears inverted head-down by frame 2. They then crash into the water with a big splash, so their body clearly rotates rather than only the wing turning.", "model": "claude-opus-5-5"}

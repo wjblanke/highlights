@@ -1,3 +1,3 @@
 #!/bin/sh
-# Last highlights run, 2026-11-30 15:00
-cd /Users/bill/video-highlights && /Users/bill/video-highlights/.venv/bin/highlights -i /Users/bill/videos --folder 'The Hatchery 10-23-2026' --batch
+# Last highlights run, 2026-12-07 19:19
+cd /home/bill/video-highlights && /home/bill/video-highlights/.venv/bin/highlights -i /home/akagi --folder 'Hatchery 8-30-2026' --batch

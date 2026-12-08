@@ -1,0 +1,1 @@
+{"category": "rider_rotates", "reason": "The rider launches high into the air, and in frames 4-6 the board goes vertical and then above the rider, so the body inverts in a loop before coming back upright and crashing on landing. This is a full aerial rotation of the rider, not just the wing turning.", "model": "claude-opus-5-5"}

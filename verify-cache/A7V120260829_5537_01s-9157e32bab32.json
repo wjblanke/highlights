@@ -1,0 +1,1 @@
+{"category": "camera_rotated", "reason": "The whole clip is rotated 90 degrees: the water and shoreline run vertically and the rider is shown sideways. The rider's body keeps roughly the same orientation through the jump, so the apparent rotation comes from the frame orientation, not from a flip.", "model": "claude-opus-5-5"}

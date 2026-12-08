@@ -1,0 +1,86 @@
+{
+  "title": "Spray Over Ipanema Ridge",
+  "bpm": 70,
+  "key_root": 5,
+  "progression": [
+    {
+      "semitones_above_key": 0,
+      "quality": "maj9"
+    },
+    {
+      "semitones_above_key": 2,
+      "quality": "dom9"
+    },
+    {
+      "semitones_above_key": 7,
+      "quality": "min7"
+    },
+    {
+      "semitones_above_key": 0,
+      "quality": "dom9"
+    }
+  ],
+  "chord_rhythm": "x.x..x.x.x..x.x.",
+  "bass": "r..rf..fr..rf..f",
+  "kick": "x..xx..xx..xx..x",
+  "clap": "x..x..x...x..xg.",
+  "closed_hat": "xxxxxxxxxxxxxxxx",
+  "open_hat": "........x.......",
+  "shaker": "x.xxx.xxx.xxx.xx",
+  "arp": "2---1-0.4---3-..",
+  "arrangement": [
+    {
+      "name": "intro",
+      "bars": 2,
+      "layers": [
+        "chords",
+        "bass"
+      ]
+    },
+    {
+      "name": "tune",
+      "bars": 8,
+      "layers": [
+        "kick",
+        "clap",
+        "hats",
+        "bass",
+        "chords",
+        "arp"
+      ]
+    },
+    {
+      "name": "interlude",
+      "bars": 4,
+      "layers": [
+        "hats",
+        "bass",
+        "chords"
+      ]
+    },
+    {
+      "name": "tune again",
+      "bars": 8,
+      "layers": [
+        "kick",
+        "clap",
+        "hats",
+        "bass",
+        "chords",
+        "arp"
+      ]
+    },
+    {
+      "name": "ending",
+      "bars": 4,
+      "layers": [
+        "hats",
+        "bass",
+        "chords",
+        "arp"
+      ]
+    }
+  ],
+  "sound": "bossa",
+  "swing": 0.02
+}

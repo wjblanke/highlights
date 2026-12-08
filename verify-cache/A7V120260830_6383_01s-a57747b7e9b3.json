@@ -1,0 +1,1 @@
+{"category": "rider_rotates", "reason": "The main rider launches into a jump (frames 2-5), and his body orientation changes from facing the camera to showing his back and then facing forward again, which suggests a spin in the air before the splashy landing. The evidence is only moderately clear, since the frames don't show the full rotation.", "model": "claude-opus-5-5"}

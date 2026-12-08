@@ -1,0 +1,88 @@
+{
+  "title": "Highlight Reel Fever",
+  "bpm": 120,
+  "key_root": 9,
+  "progression": [
+    {
+      "semitones_above_key": 0,
+      "quality": "maj7"
+    },
+    {
+      "semitones_above_key": 9,
+      "quality": "min7"
+    },
+    {
+      "semitones_above_key": 5,
+      "quality": "maj"
+    },
+    {
+      "semitones_above_key": 7,
+      "quality": "dom7"
+    }
+  ],
+  "chord_rhythm": "x..x..x.x-------",
+  "bass": "r.o.r.oor.o.fbo.",
+  "kick": "x...x...x...x...",
+  "clap": "....x..g....x...",
+  "closed_hat": "xxxxxxxxxxxxxxxx",
+  "open_hat": "..x...x...x...x.",
+  "shaker": "x.x.x.x.x.x.x.x.",
+  "arp": "2.2.4---3.3.1---",
+  "arrangement": [
+    {
+      "name": "Intro",
+      "bars": 4,
+      "layers": [
+        "chords",
+        "arp"
+      ]
+    },
+    {
+      "name": "Groove",
+      "bars": 8,
+      "layers": [
+        "kick",
+        "clap",
+        "hats",
+        "bass",
+        "chords"
+      ]
+    },
+    {
+      "name": "Full Band",
+      "bars": 8,
+      "layers": [
+        "kick",
+        "clap",
+        "hats",
+        "bass",
+        "chords",
+        "arp"
+      ]
+    },
+    {
+      "name": "Break",
+      "bars": 4,
+      "layers": [
+        "kick",
+        "clap",
+        "hats",
+        "bass"
+      ]
+    },
+    {
+      "name": "Finale",
+      "bars": 8,
+      "layers": [
+        "kick",
+        "clap",
+        "hats",
+        "bass",
+        "chords",
+        "arp"
+      ]
+    }
+  ],
+  "sound": "disco",
+  "swing": 0.0
+}

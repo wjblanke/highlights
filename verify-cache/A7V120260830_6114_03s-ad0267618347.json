@@ -1,0 +1,1 @@
+{"category": "rider_rotates", "reason": "The rider leaves the water in a jump (frames 4-8) and the body orientation changes through the air, landing facing a different direction with the wing repositioned. This indicates an aerial spin rather than just a wing flip.", "model": "claude-opus-5-5"}

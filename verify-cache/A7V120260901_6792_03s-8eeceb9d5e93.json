@@ -1,0 +1,1 @@
+{"category": "rider_rotates", "reason": "The rider leaves the water (board clearly airborne in frames 4-7) and his body orientation changes from facing away, to facing the camera mid-air, and back to facing away, indicating an aerial spin rather than just a wing flip.", "model": "claude-opus-5-5"}

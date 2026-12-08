@@ -1,0 +1,1 @@
+{"category": "rider_rotates", "reason": "The followed rider is airborne and inverted in frames 0-2, then lands with a big splash in frames 5-6, so their body flips through the air rather than only the wing turning.", "model": "claude-opus-5-5"}

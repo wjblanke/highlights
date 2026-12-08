@@ -1,0 +1,1 @@
+{"category": "rider_rotates", "reason": "In the middle of the clip the rider is airborne above the water, and their body orientation changes from frame to frame, including tilted and inverted positions. This points to a flip or tumbling crash rather than the wing alone turning.", "model": "claude-opus-5-5"}

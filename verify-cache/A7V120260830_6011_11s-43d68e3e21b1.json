@@ -1,0 +1,1 @@
+{"category": "rider_rotates", "reason": "The rider launches into the air with the board (frames 2\u20134), and their body goes horizontal or inverted mid-air (frames 4 and 7), which indicates a flip or rotation. They then splash down into the water (frames 8\u20139) before recovering.", "model": "claude-opus-5-5"}
